@@ -1,4 +1,4 @@
-## Updated on 2026.11.30
+## Updated on 2026.12.03
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,6 +15,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-01**|**What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending**|Junior Cedric Tonga et.al.|[2612.02865](http://arxiv.org/abs/2612.02865)|null|
+|**2026-12-01**|**AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection**|Leonardo Bruscagini de Lima et.al.|[2612.02318](http://arxiv.org/abs/2612.02318)|null|
+|**2026-12-01**|**Copied and Perturbed: A String-Based Likelihood-Ratio Membership Inference Attack on LLM In-Context Table Synthesis**|Joshua Ward et.al.|[2612.02259](http://arxiv.org/abs/2612.02259)|null|
+|**2026-12-01**|**Closing the Stage Boundary: Inter-Stage Handoff Repair Reduces Over-Refusal in LLM Intention Analysis**|Xiaodong Li et.al.|[2612.01915](http://arxiv.org/abs/2612.01915)|null|
+|**2026-12-01**|**Show, Don't Tell: Making Execution Evidence a Prerequisite for Tool Use**|Chuanqi Shi et.al.|[2612.01175](http://arxiv.org/abs/2612.01175)|null|
+|**2026-12-01**|**CulturaVerse: Culturally-Aware Multilingual Jailbreak Attacks on Large Language Models**|Saikat Mondal et.al.|[2612.01116](http://arxiv.org/abs/2612.01116)|null|
+|**2026-12-01**|**SPAR: Sparse-space Poisoning Attack on Retrieval-Augmented Generation Systems**|Qingyuan Zheng et.al.|[2612.00859](http://arxiv.org/abs/2612.00859)|null|
+|**2026-12-01**|**Tree-Constrained Adaptive Coverage Search for Knowledge Extraction Attacks against Retrieval-Augmented Generation**|Wenyun Li et.al.|[2612.00801](http://arxiv.org/abs/2612.00801)|null|
+|**2026-12-01**|**Extending Difference-in-Means Activation Steering with Reference Points and Covariance Structure**|Keiji Inoue et.al.|[2612.00787](http://arxiv.org/abs/2612.00787)|null|
+|**2026-12-01**|**Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?**|Ali Mohammadi Ruzbahani et.al.|[2612.00760](http://arxiv.org/abs/2612.00760)|null|
 |**2026-11-27**|**Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks**|Samuel Simko et.al.|[2611.37917](http://arxiv.org/abs/2611.37917)|null|
 |**2026-11-27**|**Monitoring Activations for Real-Time Detection of Cyber Misuse**|Carlo Alfano et.al.|[2611.37857](http://arxiv.org/abs/2611.37857)|null|
 |**2026-11-27**|**BhashaGuard: Robust Transformer Models for Hindi Language under Stealthy Poisoning Attacks**|Koushik Layek et.al.|[2611.37357](http://arxiv.org/abs/2611.37357)|null|
@@ -3319,7 +3329,7 @@
 |**2014-09-09**|**Object-Oriented Programming, Functional Programming and R**|John M. Chambers et.al.|[1409.3531](http://arxiv.org/abs/1409.3531)|**[link](https://github.com/Saadnadeem07/Cricbuzz-Management-System-OOP)**|
 |**2013-12-11**|**Semantic Types, Lexical Sorts and Classifiers**|Bruno Mery et.al.|[1312.3168](http://arxiv.org/abs/1312.3168)|**[link](https://github.com/m77203211/scp035)**|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## MultiModal Jailbreak & Defense
 
@@ -3327,6 +3337,14 @@
 |---|---|---|---|---|
 |**2006-08-21**|**AEGIS: Galaxy Spectral Energy Distributions from the X-Ray to Radio**|N. P. Konidaris et.al.|[astro-ph/0608378](http://arxiv.org/abs/astro-ph/0608378)|null|
 |**2004-02-12**|**The Team Keck Treasury Redshift Survey of the GOODS-North Field**|Gregory D. Wirth et.al.|[astro-ph/0401353](http://arxiv.org/abs/astro-ph/0401353)|null|
+|**2026-12-01**|**Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models**|Simone Caldarella et.al.|[2612.01883](http://arxiv.org/abs/2612.01883)|null|
+|**2026-11-30**|**SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection**|Chenchen Jing et.al.|[2611.41910](http://arxiv.org/abs/2611.41910)|null|
+|**2026-11-30**|**BasketTactics: Benchmarking Possession-Level Tactical Reasoning in Basketball**|Ya Jing et.al.|[2611.40744](http://arxiv.org/abs/2611.40744)|null|
+|**2026-11-30**|**Adversarial Vulnerability of Relational Reasoning in LVLMs**|Kawshik Banerjee et.al.|[2611.40527](http://arxiv.org/abs/2611.40527)|null|
+|**2026-11-30**|**Safe in Its Own Words: Self-Guided Safety Alignment for Multimodal Reasoning Models**|Adeel Yousaf et.al.|[2611.40302](http://arxiv.org/abs/2611.40302)|null|
+|**2026-11-30**|**SteeringFrames: Innocuous Changes that Steer Multimodal Language Models**|Sanzhar Bissenali et.al.|[2611.40293](http://arxiv.org/abs/2611.40293)|null|
+|**2026-11-29**|**How to Backdoor LLMs via Hardware Model Co-Attack?**|Sanskar Amgain et.al.|[2611.40062](http://arxiv.org/abs/2611.40062)|null|
+|**2026-11-28**|**DiE-VL: Robust and Transferable Defense against Image Editing via VLM Perturbation**|Qichen Zhao et.al.|[2611.38794](http://arxiv.org/abs/2611.38794)|null|
 |**2026-11-26**|**RotGuard: Identity Protection in Personalized Diffusion Models via Rotation-Guided Geometry Disruption**|Lizhi Xiong et.al.|[2611.35689](http://arxiv.org/abs/2611.35689)|null|
 |**2026-11-25**|**VisualMontage: Manipulating the Beliefs of Vision-Language Agents with Authentic Image Sequences**|Jinwei Hu et.al.|[2611.34603](http://arxiv.org/abs/2611.34603)|null|
 |**2026-11-24**|**AVERT: Anomalous Value Erasure with Response Testing against Visual Prompt Injection**|Newt Hue-Nam K. Nguyen et.al.|[2611.33532](http://arxiv.org/abs/2611.33532)|null|
@@ -4768,5 +4786,5 @@
 |**2009-08-31**|**Generation of Sound Bullets with a Nonlinear Acoustic Lens**|Alessandro Spadoni et.al.|[0909.0068](http://arxiv.org/abs/0909.0068)|null|
 |**2007-12-10**|**A Catalog of Bright Star Clusters in the Interacting Galaxy M51**|Narae Hwang et.al.|[0712.1420](http://arxiv.org/abs/0712.1420)|null|
 
-<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
