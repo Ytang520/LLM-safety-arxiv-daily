@@ -3346,7 +3346,7 @@
 |**2004-02-12**|**The Team Keck Treasury Redshift Survey of the GOODS-North Field**|Gregory D. Wirth et.al.|[astro-ph/0401353](http://arxiv.org/abs/astro-ph/0401353)|null|
 |**2026-12-03**|**SLAE: Sparse Locality-Aware Editing for Safety-Aligned MLLMs**|Jiaqing Li et.al.|[2612.05336](http://arxiv.org/abs/2612.05336)|null|
 |**2026-12-03**|**System Prompt Extraction against Vision-Language Models**|Khanh Nguyen et.al.|[2612.05070](http://arxiv.org/abs/2612.05070)|null|
-|**2026-12-01**|**Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models**|Simone Caldarella et.al.|[2612.01883](http://arxiv.org/abs/2612.01883)|null|
+|**2026-12-01**|**Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models**|Simone Caldarella et.al.|[2612.01883](http://arxiv.org/abs/2612.01883)|**[link](https://github.com/SimoneCaldarella/who-is-in-the-image)**|
 |**2026-11-30**|**SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection**|Chenchen Jing et.al.|[2611.41910](http://arxiv.org/abs/2611.41910)|null|
 |**2026-12-03**|**BasketTactics: Benchmarking Possession-Level Tactical Reasoning in Basketball**|Ya Jing et.al.|[2611.40744](http://arxiv.org/abs/2611.40744)|null|
 |**2026-11-30**|**Adversarial Vulnerability of Relational Reasoning in LVLMs**|Kawshik Banerjee et.al.|[2611.40527](http://arxiv.org/abs/2611.40527)|null|
