@@ -1,4 +1,4 @@
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,6 +15,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts**|Ahmad Mohammadi et.al.|[2612.07555](http://arxiv.org/abs/2612.07555)|null|
+|**2026-12-04**|**Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models**|Keuntae Kim et.al.|[2612.07331](http://arxiv.org/abs/2612.07331)|null|
+|**2026-12-04**|**SoK: Security Benchmarking for Autonomous AI Agents**|Antony Samuel et.al.|[2612.06948](http://arxiv.org/abs/2612.06948)|null|
+|**2026-12-03**|**Keep This Secret: How Confidentiality Instructions Reshape In-Context Secret Leakage**|Md. Rafiur Rahman et.al.|[2612.06374](http://arxiv.org/abs/2612.06374)|null|
 |**2026-12-03**|**StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery**|Jingyang Lu et.al.|[2612.06134](http://arxiv.org/abs/2612.06134)|null|
 |**2026-12-03**|**SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness**|Yuanwei Wu et.al.|[2612.05583](http://arxiv.org/abs/2612.05583)|null|
 |**2026-12-03**|**Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies**|Mukesh Mani Tripathi et.al.|[2612.04847](http://arxiv.org/abs/2612.04847)|null|
@@ -3336,7 +3340,7 @@
 |**2014-09-09**|**Object-Oriented Programming, Functional Programming and R**|John M. Chambers et.al.|[1409.3531](http://arxiv.org/abs/1409.3531)|**[link](https://github.com/Saadnadeem07/Cricbuzz-Management-System-OOP)**|
 |**2013-12-11**|**Semantic Types, Lexical Sorts and Classifiers**|Bruno Mery et.al.|[1312.3168](http://arxiv.org/abs/1312.3168)|**[link](https://github.com/m77203211/scp035)**|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 ## MultiModal Jailbreak & Defense
 
@@ -3344,6 +3348,8 @@
 |---|---|---|---|---|
 |**2006-08-21**|**AEGIS: Galaxy Spectral Energy Distributions from the X-Ray to Radio**|N. P. Konidaris et.al.|[astro-ph/0608378](http://arxiv.org/abs/astro-ph/0608378)|null|
 |**2004-02-12**|**The Team Keck Treasury Redshift Survey of the GOODS-North Field**|Gregory D. Wirth et.al.|[astro-ph/0401353](http://arxiv.org/abs/astro-ph/0401353)|null|
+|**2026-12-04**|**ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Perception-to-Decision Safety Dynamics**|Hongyi Li et.al.|[2612.07106](http://arxiv.org/abs/2612.07106)|null|
+|**2026-12-04**|**Towards Non-Transferable Multimodal Large Language Models via Language-Guided Visual Nullification**|Zhifang Zhang et.al.|[2612.06931](http://arxiv.org/abs/2612.06931)|null|
 |**2026-12-03**|**SLAE: Sparse Locality-Aware Editing for Safety-Aligned MLLMs**|Jiaqing Li et.al.|[2612.05336](http://arxiv.org/abs/2612.05336)|null|
 |**2026-12-03**|**System Prompt Extraction against Vision-Language Models**|Khanh Nguyen et.al.|[2612.05070](http://arxiv.org/abs/2612.05070)|null|
 |**2026-12-01**|**Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models**|Simone Caldarella et.al.|[2612.01883](http://arxiv.org/abs/2612.01883)|null|
@@ -4795,5 +4801,5 @@
 |**2009-08-31**|**Generation of Sound Bullets with a Nonlinear Acoustic Lens**|Alessandro Spadoni et.al.|[0909.0068](http://arxiv.org/abs/0909.0068)|null|
 |**2007-12-10**|**A Catalog of Bright Star Clusters in the Interacting Galaxy M51**|Narae Hwang et.al.|[0712.1420](http://arxiv.org/abs/0712.1420)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
