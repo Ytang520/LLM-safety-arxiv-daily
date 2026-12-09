@@ -15,13 +15,14 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-08**|**One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents**|Hao Sui et.al.|[2612.13381](http://arxiv.org/abs/2612.13381)|null|
 |**2026-12-08**|**SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents**|Qiang Yu et.al.|[2612.12436](http://arxiv.org/abs/2612.12436)|null|
 |**2026-12-07**|**Selection Biases in LLM Attack Agents: Vulnerabilities as Deception Surfaces**|Lilianne Brush et.al.|[2612.12039](http://arxiv.org/abs/2612.12039)|null|
 |**2026-12-07**|**Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026**|Xavier Bellekens et.al.|[2612.11607](http://arxiv.org/abs/2612.11607)|null|
 |**2026-12-07**|**Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models**|Yusuf Hussein et.al.|[2612.11370](http://arxiv.org/abs/2612.11370)|null|
 |**2026-12-07**|**NXDirection: Bringing the NX-bit to the Residual Stream**|Tamás Vörös et.al.|[2612.11013](http://arxiv.org/abs/2612.11013)|null|
 |**2026-12-07**|**HARLEY: Measuring single-turn misalignment under user pressure with matched controls**|Ty Brassington et.al.|[2612.10623](http://arxiv.org/abs/2612.10623)|null|
-|**2026-12-06**|**Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots**|Mateo Rojas-Carulla et.al.|[2612.09713](http://arxiv.org/abs/2612.09713)|null|
+|**2026-12-08**|**Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots**|Mateo Rojas-Carulla et.al.|[2612.09713](http://arxiv.org/abs/2612.09713)|null|
 |**2026-12-06**|**Same Glyphs, Different Code Points: Imperceptible Adversarial Attacks on Tibetan Language Models via Coded Character Set Switching**|Xi Cao et.al.|[2612.09547](http://arxiv.org/abs/2612.09547)|null|
 |**2026-12-05**|**Too Perfect to Be Human: Detecting LLM Contamination in Survey Open-Ends Depends on Respondent Satisficing**|Mao Li et.al.|[2612.09082](http://arxiv.org/abs/2612.09082)|null|
 |**2026-12-04**|**Geometry and Causal Effects of Truth Directions During Roleplay**|Elliot Nelson et.al.|[2612.08258](http://arxiv.org/abs/2612.08258)|null|
@@ -3358,6 +3359,9 @@
 |---|---|---|---|---|
 |**2006-08-21**|**AEGIS: Galaxy Spectral Energy Distributions from the X-Ray to Radio**|N. P. Konidaris et.al.|[astro-ph/0608378](http://arxiv.org/abs/astro-ph/0608378)|null|
 |**2004-02-12**|**The Team Keck Treasury Redshift Survey of the GOODS-North Field**|Gregory D. Wirth et.al.|[astro-ph/0401353](http://arxiv.org/abs/astro-ph/0401353)|null|
+|**2026-12-08**|**Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats**|Sai Yashwant et.al.|[2612.13226](http://arxiv.org/abs/2612.13226)|null|
+|**2026-12-08**|**One Perturbation Is All You Need: Universal Test-Time Defense for CLIP via Prototype-Guided Bidirectional Optimization**|Zekun Li et.al.|[2612.13157](http://arxiv.org/abs/2612.13157)|null|
+|**2026-12-08**|**Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models**|Hao Fang et.al.|[2612.13048](http://arxiv.org/abs/2612.13048)|null|
 |**2026-12-08**|**Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses**|Rujin Liang et.al.|[2612.12639](http://arxiv.org/abs/2612.12639)|null|
 |**2026-12-07**|**SafeGrad: A Severity-Graded Benchmark for Safety Evaluation, Defense, and Attack of Text-to-Image Models**|Duc Minh Vo et.al.|[2612.11292](http://arxiv.org/abs/2612.11292)|null|
 |**2026-12-07**|**HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation**|Zonghao Ying et.al.|[2612.10967](http://arxiv.org/abs/2612.10967)|null|
