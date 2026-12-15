@@ -781,7 +781,7 @@
 |**2026-05-19**|**Backdooring Masked Diffusion Language Models**|Daniel Yiming Cao et.al.|[2605.19262](http://arxiv.org/abs/2605.19262)|null|
 |**2026-05-18**|**On the Geometric Limits of Transformer Defenses against Obfuscation Attacks: Latent Embedding Collapse & Performance Robustness Gap**|Becky Mashaido et.al.|[2605.19159](http://arxiv.org/abs/2605.19159)|null|
 |**2026-05-18**|**Be Kind, Rewrite: Benign Projections via Rewriting Defend Against LLM Data Poisoning Attacks**|John T. Halloran et.al.|[2605.19147](http://arxiv.org/abs/2605.19147)|null|
-|**2026-05-18**|**GRASP: Deterministic argument ranking in interaction graphs**|Diganta Misra et.al.|[2605.19141](http://arxiv.org/abs/2605.19141)|null|
+|**2026-05-18**|**GRASP: Deterministic argument ranking in interaction graphs**|Diganta Misra et.al.|[2605.19141](http://arxiv.org/abs/2605.19141)|**[link](https://github.com/digantamisra98/grasp-code)**|
 |**2026-05-18**|**OEP: Poisoning Self-Evolving LLM Agents via Locally Correct but Non-Transferable Experiences**|Kaixiang Wang et.al.|[2605.18930](http://arxiv.org/abs/2605.18930)|null|
 |**2026-05-18**|**Language-Switching Triggers Take a Latent Detour Through Language Models**|Francis Kulumba et.al.|[2605.18646](http://arxiv.org/abs/2605.18646)|null|
 |**2026-05-18**|**REBAR: Reference Ethical Benchmark for Autonomy Readiness**|Jonathan Diller et.al.|[2605.18423](http://arxiv.org/abs/2605.18423)|null|
@@ -4286,10 +4286,10 @@
 |**2025-01-31**|**UniGuard: Towards Universal Safety Guardrails for Jailbreak Attacks on Multimodal Large Language Models**|Sejoon Oh et.al.|[2411.01703](http://arxiv.org/abs/2411.01703)|null|
 |**2024-11-01**|**Certified Robustness for Deep Equilibrium Models via Serialized Random Smoothing**|Weizhi Gao et.al.|[2411.00899](http://arxiv.org/abs/2411.00899)|null|
 |**2025-09-25**|**IDEATOR: Jailbreaking and Benchmarking Large Vision-Language Models Using Themselves**|Ruofan Wang et.al.|[2411.00827](http://arxiv.org/abs/2411.00827)|**[link](https://github.com/roywang021/IDEATOR)**|
-|**2024-11-14**|**DiffPAD: Denoising Diffusion-based Adversarial Patch Decontamination**|Jia Fu et.al.|[2410.24006](http://arxiv.org/abs/2410.24006)|null|
+|**2024-11-14**|**DiffPAD: Denoising Diffusion-based Adversarial Patch Decontamination**|Jia Fu et.al.|[2410.24006](http://arxiv.org/abs/2410.24006)|**[link](https://github.com/JasonFu1998/DiffPAD)**|
 |**2024-10-31**|**Audio Is the Achilles' Heel: Red Teaming Audio Large Multimodal Models**|Hao Yang et.al.|[2410.23861](http://arxiv.org/abs/2410.23861)|null|
 |**2025-05-17**|**Adversarial Attacks of Vision Tasks in the Past 10 Years: A Survey**|Chiyu Zhang et.al.|[2410.23687](http://arxiv.org/abs/2410.23687)|null|
-|**2024-10-30**|**ProTransformer: Robustify Transformers via Plug-and-Play Paradigm**|Zhichao Hou et.al.|[2410.23182](http://arxiv.org/abs/2410.23182)|null|
+|**2024-10-30**|**ProTransformer: Robustify Transformers via Plug-and-Play Paradigm**|Zhichao Hou et.al.|[2410.23182](http://arxiv.org/abs/2410.23182)|**[link](https://github.com/chris-hzc/ProTransformer)**|
 |**2025-02-12**|**BlueSuffix: Reinforced Blue Teaming for Vision-Language Models Against Jailbreak Attacks**|Yunhan Zhao et.al.|[2410.20971](http://arxiv.org/abs/2410.20971)|**[link](https://github.com/Vinsonzyh/BlueSuffix)**|
 |**2024-10-25**|**Expose Before You Defend: Unifying and Enhancing Backdoor Defenses via Exposed Models**|Yige Li et.al.|[2410.19427](http://arxiv.org/abs/2410.19427)|**[link](https://github.com/bboylyg/Expose-Before-You-Defend)**|
 |**2024-10-21**|**Extracting Spatiotemporal Data from Gradients with Large Language Models**|Lele Zheng et.al.|[2410.16121](http://arxiv.org/abs/2410.16121)|null|
