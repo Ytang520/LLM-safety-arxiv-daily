@@ -1,4 +1,4 @@
-## Updated on 2026.12.13
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,9 +15,12 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-11**|**Text Preprocessing for Red Teaming of Large Language Models**|Erion Çano et.al.|[2612.18946](http://arxiv.org/abs/2612.18946)|null|
+|**2026-12-11**|**Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models**|Wenchao Du et.al.|[2612.18866](http://arxiv.org/abs/2612.18866)|null|
+|**2026-12-11**|**Argox: A Framework for Securing Large Language Models from Model Inversion Attacks**|Mansi Krishnakant Modi et.al.|[2612.18849](http://arxiv.org/abs/2612.18849)|null|
 |**2026-12-10**|**Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems**|Md Tahmid Rashid et.al.|[2612.17184](http://arxiv.org/abs/2612.17184)|null|
 |**2026-12-10**|**An Autonomous AI Agent for Validating External Attack-Surface Exploitability**|Ralph Elsaghbini et.al.|[2612.17044](http://arxiv.org/abs/2612.17044)|null|
-|**2026-12-10**|**Probe Hygiene: Same Hidden States, Opposite Probe Conclusions**|Liming Liu et.al.|[2612.16903](http://arxiv.org/abs/2612.16903)|**[link](https://github.com/keepkeen/probe-hygiene)**|
+|**2026-12-10**|**Probe Hygiene: Same Hidden States, Opposite Probe Conclusions**|Liming Liu et.al.|[2612.16903](http://arxiv.org/abs/2612.16903)|null|
 |**2026-12-10**|**SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents**|Yifei Wang et.al.|[2612.16134](http://arxiv.org/abs/2612.16134)|null|
 |**2026-12-10**|**When Logits Lie: Attacking and Defending Federated LLM Distillation**|Sahar Ghoflsaz Ghinani et.al.|[2612.15974](http://arxiv.org/abs/2612.15974)|null|
 |**2026-12-09**|**ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost**|Chijung Park et.al.|[2612.15802](http://arxiv.org/abs/2612.15802)|null|
@@ -3362,7 +3365,7 @@
 |**2014-09-09**|**Object-Oriented Programming, Functional Programming and R**|John M. Chambers et.al.|[1409.3531](http://arxiv.org/abs/1409.3531)|**[link](https://github.com/Saadnadeem07/Cricbuzz-Management-System-OOP)**|
 |**2013-12-11**|**Semantic Types, Lexical Sorts and Classifiers**|Bruno Mery et.al.|[1312.3168](http://arxiv.org/abs/1312.3168)|**[link](https://github.com/m77203211/scp035)**|
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 ## MultiModal Jailbreak & Defense
 
@@ -3370,6 +3373,8 @@
 |---|---|---|---|---|
 |**2006-08-21**|**AEGIS: Galaxy Spectral Energy Distributions from the X-Ray to Radio**|N. P. Konidaris et.al.|[astro-ph/0608378](http://arxiv.org/abs/astro-ph/0608378)|null|
 |**2004-02-12**|**The Team Keck Treasury Redshift Survey of the GOODS-North Field**|Gregory D. Wirth et.al.|[astro-ph/0401353](http://arxiv.org/abs/astro-ph/0401353)|null|
+|**2026-12-11**|**No Words Needed: Automated Semantic Prompt Injection via Text-Free Images**|Chih Yang et.al.|[2612.18611](http://arxiv.org/abs/2612.18611)|null|
+|**2026-12-10**|**P4Ms: Privacy Measurements for Multistage and Multimodal Models**|Bartłomiej Marek et.al.|[2612.17696](http://arxiv.org/abs/2612.17696)|null|
 |**2026-12-10**|**BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation**|Abdullah Arafat Miah et.al.|[2612.16247](http://arxiv.org/abs/2612.16247)|null|
 |**2026-12-09**|**GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense**|Xi Wang et.al.|[2612.14611](http://arxiv.org/abs/2612.14611)|null|
 |**2026-12-09**|**Towards Safe Robotic Perception: A Black-Box Defense Against Typographic and Visual Jailbreak Attacks in LVLMs**|Ahmed Abdelnaby et.al.|[2612.14241](http://arxiv.org/abs/2612.14241)|null|
@@ -4835,5 +4840,5 @@
 |**2009-08-31**|**Generation of Sound Bullets with a Nonlinear Acoustic Lens**|Alessandro Spadoni et.al.|[0909.0068](http://arxiv.org/abs/0909.0068)|null|
 |**2007-12-10**|**A Catalog of Bright Star Clusters in the Interacting Galaxy M51**|Narae Hwang et.al.|[0712.1420](http://arxiv.org/abs/0712.1420)|null|
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
