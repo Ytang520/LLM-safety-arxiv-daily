@@ -20,7 +20,7 @@
 |**2026-12-15**|**Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy**|Sanghyeok Park et.al.|[2612.23993](http://arxiv.org/abs/2612.23993)|**[link](https://github.com/hyeok1235/AdapTax)**|
 |**2026-12-15**|**Same Answer, Different Lesson: Defending On-Policy Distillation via Signal Decoupling**|Yufan Zhou et.al.|[2612.23878](http://arxiv.org/abs/2612.23878)|null|
 |**2026-12-15**|**NS-SES: Query-Anchored Sparse Evidence Selection with Null-Sink Anti-Contamination for Multi-Turn Jailbreak Guardrails**|Ziye Zhan et.al.|[2612.23802](http://arxiv.org/abs/2612.23802)|null|
-|**2026-12-15**|**Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety**|Mickel Liu et.al.|[2612.23707](http://arxiv.org/abs/2612.23707)|null|
+|**2026-12-15**|**Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety**|Mickel Liu et.al.|[2612.23707](http://arxiv.org/abs/2612.23707)|**[link](https://github.com/mickelliu/parry)**|
 |**2026-12-15**|**DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems**|Seokjin Hwang et.al.|[2612.23651](http://arxiv.org/abs/2612.23651)|null|
 |**2026-12-14**|**Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification**|Layla Payton et.al.|[2612.23378](http://arxiv.org/abs/2612.23378)|null|
 |**2026-12-14**|**Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games**|Ruiyang Xu et.al.|[2612.23339](http://arxiv.org/abs/2612.23339)|null|
