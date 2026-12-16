@@ -15,6 +15,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-15**|**ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models**|Adib Sakhawat et.al.|[2612.24974](http://arxiv.org/abs/2612.24974)|null|
+|**2026-12-15**|**Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts**|Abdulazeez Mohammed et.al.|[2612.24715](http://arxiv.org/abs/2612.24715)|null|
+|**2026-12-15**|**Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy**|Sanghyeok Park et.al.|[2612.23993](http://arxiv.org/abs/2612.23993)|**[link](https://github.com/hyeok1235/AdapTax)**|
+|**2026-12-15**|**Same Answer, Different Lesson: Defending On-Policy Distillation via Signal Decoupling**|Yufan Zhou et.al.|[2612.23878](http://arxiv.org/abs/2612.23878)|null|
+|**2026-12-15**|**NS-SES: Query-Anchored Sparse Evidence Selection with Null-Sink Anti-Contamination for Multi-Turn Jailbreak Guardrails**|Ziye Zhan et.al.|[2612.23802](http://arxiv.org/abs/2612.23802)|null|
+|**2026-12-15**|**Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety**|Mickel Liu et.al.|[2612.23707](http://arxiv.org/abs/2612.23707)|null|
+|**2026-12-15**|**DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems**|Seokjin Hwang et.al.|[2612.23651](http://arxiv.org/abs/2612.23651)|null|
+|**2026-12-14**|**Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification**|Layla Payton et.al.|[2612.23378](http://arxiv.org/abs/2612.23378)|null|
+|**2026-12-14**|**Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games**|Ruiyang Xu et.al.|[2612.23339](http://arxiv.org/abs/2612.23339)|null|
+|**2026-12-14**|**SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery**|Shenyang Huang et.al.|[2612.23293](http://arxiv.org/abs/2612.23293)|null|
 |**2026-12-14**|**Gradient-Guided Smoothing for LLM Safety Defense**|Yuxuan Gu et.al.|[2612.22423](http://arxiv.org/abs/2612.22423)|null|
 |**2026-12-14**|**Subset Selection Techniques for Robust and Efficient Machine Learning**|Kiran Purohit et.al.|[2612.21772](http://arxiv.org/abs/2612.21772)|null|
 |**2026-12-12**|**AI Agent Governance with Formal Verification**|Jie-Jing Shao et.al.|[2612.19882](http://arxiv.org/abs/2612.19882)|**[link](https://github.com/EaCognitive/agentgate)**|
@@ -3378,6 +3388,8 @@
 |---|---|---|---|---|
 |**2006-08-21**|**AEGIS: Galaxy Spectral Energy Distributions from the X-Ray to Radio**|N. P. Konidaris et.al.|[astro-ph/0608378](http://arxiv.org/abs/astro-ph/0608378)|null|
 |**2004-02-12**|**The Team Keck Treasury Redshift Survey of the GOODS-North Field**|Gregory D. Wirth et.al.|[astro-ph/0401353](http://arxiv.org/abs/astro-ph/0401353)|null|
+|**2026-12-15**|**Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning**|Luca Zhou et.al.|[2612.25035](http://arxiv.org/abs/2612.25035)|null|
+|**2026-12-14**|**Multimodal Authority Routing for Inference-Time Jailbreak Defense**|Yuyu Guo et.al.|[2612.23209](http://arxiv.org/abs/2612.23209)|null|
 |**2026-12-14**|**Poisoning the Test-Time Cache of Vision-Language Models**|Utshab Kumar Ghosh et.al.|[2612.21478](http://arxiv.org/abs/2612.21478)|null|
 |**2026-12-09**|**Detecting Visual Prompt Injection in Vision Language Models with a Recall Guarantee**|Orkhan Javadli et.al.|[2612.19168](http://arxiv.org/abs/2612.19168)|null|
 |**2026-12-11**|**No Words Needed: Automated Semantic Prompt Injection via Text-Free Images**|Chih Yang et.al.|[2612.18611](http://arxiv.org/abs/2612.18611)|null|
