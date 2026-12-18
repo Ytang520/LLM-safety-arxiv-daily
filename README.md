@@ -1,4 +1,4 @@
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,10 +15,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models**|Dat Nguyen et.al.|[2612.28745](http://arxiv.org/abs/2612.28745)|null|
+|**2026-12-17**|**MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge**|Weidi Luo et.al.|[2612.28644](http://arxiv.org/abs/2612.28644)|null|
+|**2026-12-17**|**Introducing SHARP: Autonomous, Host-Agnostic Behavioural Detection from Raw Endpoint Telemetry**|Even Eilertse et.al.|[2612.28412](http://arxiv.org/abs/2612.28412)|null|
+|**2026-12-17**|**BehaveFL: Behavior-Aware Safety Aggregation for Federated LoRA Fine-Tuning at the Edge**|Senmao Qi et.al.|[2612.28163](http://arxiv.org/abs/2612.28163)|null|
+|**2026-12-17**|**AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking**|Quanchen Zou et.al.|[2612.28030](http://arxiv.org/abs/2612.28030)|null|
+|**2026-12-15**|**Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP**|Uyen N. Le-Khac et.al.|[2612.27494](http://arxiv.org/abs/2612.27494)|null|
 |**2026-12-16**|**Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment**|Tiansheng Huang et.al.|[2612.25747](http://arxiv.org/abs/2612.25747)|null|
 |**2026-12-15**|**ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models**|Adib Sakhawat et.al.|[2612.24974](http://arxiv.org/abs/2612.24974)|null|
 |**2026-12-15**|**Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts**|Abdulazeez Mohammed et.al.|[2612.24715](http://arxiv.org/abs/2612.24715)|null|
-|**2026-12-15**|**Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy**|Sanghyeok Park et.al.|[2612.23993](http://arxiv.org/abs/2612.23993)|**[link](https://github.com/hyeok1235/AdapTax)**|
+|**2026-12-15**|**Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy**|Sanghyeok Park et.al.|[2612.23993](http://arxiv.org/abs/2612.23993)|null|
 |**2026-12-15**|**Same Answer, Different Lesson: Defending On-Policy Distillation via Signal Decoupling**|Yufan Zhou et.al.|[2612.23878](http://arxiv.org/abs/2612.23878)|null|
 |**2026-12-15**|**NS-SES: Query-Anchored Sparse Evidence Selection with Null-Sink Anti-Contamination for Multi-Turn Jailbreak Guardrails**|Ziye Zhan et.al.|[2612.23802](http://arxiv.org/abs/2612.23802)|null|
 |**2026-12-15**|**Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety**|Mickel Liu et.al.|[2612.23707](http://arxiv.org/abs/2612.23707)|null|
@@ -3381,7 +3387,7 @@
 |**2014-09-09**|**Object-Oriented Programming, Functional Programming and R**|John M. Chambers et.al.|[1409.3531](http://arxiv.org/abs/1409.3531)|**[link](https://github.com/Saadnadeem07/Cricbuzz-Management-System-OOP)**|
 |**2013-12-11**|**Semantic Types, Lexical Sorts and Classifiers**|Bruno Mery et.al.|[1312.3168](http://arxiv.org/abs/1312.3168)|**[link](https://github.com/m77203211/scp035)**|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 ## MultiModal Jailbreak & Defense
 
@@ -3389,6 +3395,9 @@
 |---|---|---|---|---|
 |**2006-08-21**|**AEGIS: Galaxy Spectral Energy Distributions from the X-Ray to Radio**|N. P. Konidaris et.al.|[astro-ph/0608378](http://arxiv.org/abs/astro-ph/0608378)|null|
 |**2004-02-12**|**The Team Keck Treasury Redshift Survey of the GOODS-North Field**|Gregory D. Wirth et.al.|[astro-ph/0401353](http://arxiv.org/abs/astro-ph/0401353)|null|
+|**2026-12-17**|**VLMVaccine: A Defense Against Jailbreak Attacks on Vision-Language Models Preserving Legitimate Functionality and Inference Efficiency**|Hongyi Miao et.al.|[2612.28757](http://arxiv.org/abs/2612.28757)|null|
+|**2026-12-17**|**OERG: Odd-Even Response Geometry for Efficient Test-Time Adversarial Defense of VLMs**|Hongru Huang et.al.|[2612.28616](http://arxiv.org/abs/2612.28616)|null|
+|**2026-12-17**|**One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses**|Jonathan Brokman et.al.|[2612.28459](http://arxiv.org/abs/2612.28459)|null|
 |**2026-12-15**|**Inverse Grounding Under Attack: The Recurrent State of VLMs as a Security Surface**|Mikhail Tregubov et.al.|[2612.25271](http://arxiv.org/abs/2612.25271)|null|
 |**2026-12-15**|**Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning**|Luca Zhou et.al.|[2612.25035](http://arxiv.org/abs/2612.25035)|null|
 |**2026-12-16**|**Multimodal Authority Routing for Inference-Time Jailbreak Defense**|Yuyu Guo et.al.|[2612.23209](http://arxiv.org/abs/2612.23209)|null|
@@ -4861,5 +4870,5 @@
 |**2009-08-31**|**Generation of Sound Bullets with a Nonlinear Acoustic Lens**|Alessandro Spadoni et.al.|[0909.0068](http://arxiv.org/abs/0909.0068)|null|
 |**2007-12-10**|**A Catalog of Bright Star Clusters in the Interacting Galaxy M51**|Narae Hwang et.al.|[0712.1420](http://arxiv.org/abs/0712.1420)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
