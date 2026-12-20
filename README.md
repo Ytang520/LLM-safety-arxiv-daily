@@ -21,10 +21,10 @@
 |**2026-12-17**|**BehaveFL: Behavior-Aware Safety Aggregation for Federated LoRA Fine-Tuning at the Edge**|Senmao Qi et.al.|[2612.28163](http://arxiv.org/abs/2612.28163)|null|
 |**2026-12-17**|**AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking**|Quanchen Zou et.al.|[2612.28030](http://arxiv.org/abs/2612.28030)|null|
 |**2026-12-15**|**Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP**|Uyen N. Le-Khac et.al.|[2612.27494](http://arxiv.org/abs/2612.27494)|null|
-|**2026-12-16**|**Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment**|Tiansheng Huang et.al.|[2612.25747](http://arxiv.org/abs/2612.25747)|null|
+|**2026-12-16**|**Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment**|Tiansheng Huang et.al.|[2612.25747](http://arxiv.org/abs/2612.25747)|**[link](https://github.com/git-disl/Tcell)**|
 |**2026-12-15**|**ArguSway: Priors, Not Arguments, Drive Stance Change in Multi-Agent Political Debate Between Large Language Models**|Adib Sakhawat et.al.|[2612.24974](http://arxiv.org/abs/2612.24974)|null|
 |**2026-12-15**|**Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts**|Abdulazeez Mohammed et.al.|[2612.24715](http://arxiv.org/abs/2612.24715)|null|
-|**2026-12-15**|**Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy**|Sanghyeok Park et.al.|[2612.23993](http://arxiv.org/abs/2612.23993)|null|
+|**2026-12-15**|**Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy**|Sanghyeok Park et.al.|[2612.23993](http://arxiv.org/abs/2612.23993)|**[link](https://github.com/hyeok1235/AdapTax)**|
 |**2026-12-15**|**Same Answer, Different Lesson: Defending On-Policy Distillation via Signal Decoupling**|Yufan Zhou et.al.|[2612.23878](http://arxiv.org/abs/2612.23878)|null|
 |**2026-12-15**|**NS-SES: Query-Anchored Sparse Evidence Selection with Null-Sink Anti-Contamination for Multi-Turn Jailbreak Guardrails**|Ziye Zhan et.al.|[2612.23802](http://arxiv.org/abs/2612.23802)|null|
 |**2026-12-15**|**Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety**|Mickel Liu et.al.|[2612.23707](http://arxiv.org/abs/2612.23707)|null|
