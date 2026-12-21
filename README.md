@@ -786,7 +786,7 @@
 |**2026-05-23**|**Demystifying the Mythos or Disrupting Bugonomics? From Zero-Day Asymmetry to Defender Remediation Throughput**|Alfredo Pesoli et.al.|[2605.24632](http://arxiv.org/abs/2605.24632)|null|
 |**2026-05-23**|**Ellipsoid Control: A White-list Jailbreak Defense via Benign Latent Modeling**|Luoyu Chen et.al.|[2605.24552](http://arxiv.org/abs/2605.24552)|null|
 |**2026-05-23**|**Jailbreak to Protect: Buffering and Reinforcing via Temporary Jailbreaking for Safe Fine-Tuning in Large Language Models**|Seokil Ham et.al.|[2605.24550](http://arxiv.org/abs/2605.24550)|**[link](https://github.com/SeokilHam/Buffer-and-Reinforce)**|
-|**2026-05-22**|**MemAudit: Post-hoc Auditing of Poisoned Agent Memory via Causal Attribution and Structural Anomaly Detection**|Zhewen Tan et.al.|[2605.23723](http://arxiv.org/abs/2605.23723)|null|
+|**2026-05-22**|**MemAudit: Post-hoc Auditing of Poisoned Agent Memory via Causal Attribution and Structural Anomaly Detection**|Zhewen Tan et.al.|[2605.23723](http://arxiv.org/abs/2605.23723)|**[link](https://github.com/Ufere/Assingment_1)**|
 |**2026-05-22**|**CachePrune: Privacy-Aware and Fine-Grained KV Cache Sharing for Efficient LLM Inference**|Guanlong Wu et.al.|[2605.23640](http://arxiv.org/abs/2605.23640)|null|
 |**2026-05-22**|**AI Security Research Should Better Incentivize Defense Research**|Youqian Zhang et.al.|[2605.23448](http://arxiv.org/abs/2605.23448)|null|
 |**2026-05-22**|**Prompt Overflow: What the Guardrail Inspects Is Not What the Model Infers**|Yuanbo Zhou et.al.|[2605.23196](http://arxiv.org/abs/2605.23196)|null|
@@ -1251,8 +1251,8 @@
 |**2026-01-13**|**Q-realign: Piggybacking Realignment on Quantization for Safe and Efficient LLM Deployment**|Qitao Tan et.al.|[2601.08089](http://arxiv.org/abs/2601.08089)|null|
 |**2026-01-12**|**When Bots Take the Bait: Exposing and Mitigating the Emerging Social Engineering Attack in Web Automation Agent**|Xinyi Wu et.al.|[2601.07263](http://arxiv.org/abs/2601.07263)|null|
 |**2026-01-12**|**Safeguarding LLM Fine-tuning via Push-Pull Distributional Alignment**|Haozhong Wang et.al.|[2601.07200](http://arxiv.org/abs/2601.07200)|null|
-|**2026-01-12**|**Defenses Against Prompt Attacks Learn Surface Heuristics**|Shawn Li et.al.|[2601.07185](http://arxiv.org/abs/2601.07185)|null|
-|**2026-01-12**|**Safe-FedLLM: Delving into the Safety of Federated Large Language Models**|Mingxiang Tao et.al.|[2601.07177](http://arxiv.org/abs/2601.07177)|null|
+|**2026-01-12**|**Defenses Against Prompt Attacks Learn Surface Heuristics**|Shawn Li et.al.|[2601.07185](http://arxiv.org/abs/2601.07185)|**[link](https://github.com/AiHeMaotai/MEval)**|
+|**2026-01-12**|**Safe-FedLLM: Delving into the Safety of Federated Large Language Models**|Mingxiang Tao et.al.|[2601.07177](http://arxiv.org/abs/2601.07177)|**[link](https://github.com/dmqx/Safe-FedLLM)**|
 |**2026-01-12**|**Enhancing Cloud Network Resilience via a Robust LLM-Empowered Multi-Agent Reinforcement Learning Framework**|Yixiao Peng et.al.|[2601.07122](http://arxiv.org/abs/2601.07122)|null|
 |**2026-01-11**|**When Should We Introduce Safety Interventions During Pretraining?**|Dylan Sam et.al.|[2601.07087](http://arxiv.org/abs/2601.07087)|null|
 |**2026-01-11**|**Overcoming the Retrieval Barrier: Indirect Prompt Injection in the Wild for LLM Systems**|Hongyan Chang et.al.|[2601.07072](http://arxiv.org/abs/2601.07072)|null|
@@ -1850,7 +1850,7 @@
 |**2025-09-20**|**Jailbreak-Tuning: Models Efficiently Learn Jailbreak Susceptibility**|Brendan Murphy et.al.|[2507.11630](http://arxiv.org/abs/2507.11630)|null|
 |**2025-10-20**|**ARMOR: Aligning Secure and Safe Large Language Models via Meticulous Reasoning**|Zhengyue Zhao et.al.|[2507.11500](http://arxiv.org/abs/2507.11500)|null|
 |**2025-07-15**|**LRCTI: A Large Language Model-Based Framework for Multi-Step Evidence Retrieval and Reasoning in Cyber Threat Intelligence Credibility Verification**|Fengxiao Tang et.al.|[2507.11310](http://arxiv.org/abs/2507.11310)|null|
-|**2025-07-15**|**The Devil behind the mask: An emergent safety vulnerability of Diffusion LLMs**|Zichen Wen et.al.|[2507.11097](http://arxiv.org/abs/2507.11097)|null|
+|**2025-07-15**|**The Devil behind the mask: An emergent safety vulnerability of Diffusion LLMs**|Zichen Wen et.al.|[2507.11097](http://arxiv.org/abs/2507.11097)|**[link](https://github.com/ZichenWen1/DIJA)**|
 |**2025-07-15**|**From Alerts to Intelligence: A Novel LLM-Aided Framework for Host-based Intrusion Detection**|Danyu Sun et.al.|[2507.10873](http://arxiv.org/abs/2507.10873)|null|
 |**2025-07-14**|**Game Theory Meets LLM and Agentic AI: Reimagining Cybersecurity for the Age of Intelligent Threats**|Quanyan Zhu et.al.|[2507.10621](http://arxiv.org/abs/2507.10621)|null|
 |**2025-07-14**|**Bridging Robustness and Generalization Against Word Substitution Attacks in NLP via the Growth Bound Matrix Approach**|Mohammed Bouri et.al.|[2507.10330](http://arxiv.org/abs/2507.10330)|null|
@@ -3068,7 +3068,7 @@
 |**2024-10-31**|**Tree of Attacks: Jailbreaking Black-Box LLMs Automatically**|Anay Mehrotra et.al.|[2312.02119](http://arxiv.org/abs/2312.02119)|null|
 |**2024-03-20**|**A Survey on Large Language Model (LLM) Security and Privacy: The Good, the Bad, and the Ugly**|Yifan Yao et.al.|[2312.02003](http://arxiv.org/abs/2312.02003)|null|
 |**2023-12-01**|**Semantics of Attack-Defense Trees for Dynamic Countermeasures and a New Hierarchy of Star-free Languages**|Thomas Brihaye et.al.|[2312.00458](http://arxiv.org/abs/2312.00458)|null|
-|**2024-09-11**|**The Philosopher's Stone: Trojaning Plugins of Large Language Models**|Tian Dong et.al.|[2312.00374](http://arxiv.org/abs/2312.00374)|null|
+|**2024-09-11**|**The Philosopher's Stone: Trojaning Plugins of Large Language Models**|Tian Dong et.al.|[2312.00374](http://arxiv.org/abs/2312.00374)|**[link](https://github.com/chichidd/llm-lora-trojan)**|
 |**2024-06-09**|**Stealthy and Persistent Unalignment on Large Language Models via Backdoor Injections**|Yuanpu Cao et.al.|[2312.00027](http://arxiv.org/abs/2312.00027)|**[link](https://github.com/CaoYuanpu/BackdoorUnalign)**|
 |**2023-11-30**|**Improving the Robustness of Transformer-based Large Language Models with Dynamic Attention**|Lujia Shen et.al.|[2311.17400](http://arxiv.org/abs/2311.17400)|null|
 |**2023-11-29**|**Identifying and Mitigating Vulnerabilities in LLM-Integrated Applications**|Fengqing Jiang et.al.|[2311.16153](http://arxiv.org/abs/2311.16153)|null|
@@ -4576,7 +4576,7 @@
 |**2024-07-17**|**DIFFender: Diffusion-Based Adversarial Defense against Patch Attacks**|Caixin Kang et.al.|[2306.09124](http://arxiv.org/abs/2306.09124)|null|
 |**2024-08-14**|**AROID: Improving Adversarial Robustness Through Online Instance-Wise Data Augmentation**|Lin Li et.al.|[2306.07197](http://arxiv.org/abs/2306.07197)|**[link](https://github.com/TreeLLi/AROID)**|
 |**2025-10-11**|**When Vision Fails: Text Attacks Against ViT and OCR**|Nicholas Boucher et.al.|[2306.07033](http://arxiv.org/abs/2306.07033)|null|
-|**2024-12-11**|**TRIGS: Trojan Identification from Gradient-based Signatures**|Mohamed E. Hussein et.al.|[2306.04877](http://arxiv.org/abs/2306.04877)|null|
+|**2024-12-11**|**TRIGS: Trojan Identification from Gradient-based Signatures**|Mohamed E. Hussein et.al.|[2306.04877](http://arxiv.org/abs/2306.04877)|**[link](https://github.com/vimal-isi-edu/trigs)**|
 |**2024-05-10**|**DiffusionShield: A Watermark for Copyright Protection against Generative Diffusion Models**|Yingqian Cui et.al.|[2306.04642](http://arxiv.org/abs/2306.04642)|null|
 |**2023-05-30**|**Seeing Seeds Beyond Weeds: Green Teaming Generative AI for Beneficial Uses**|Logan Stapleton et.al.|[2306.03097](http://arxiv.org/abs/2306.03097)|null|
 |**2023-06-04**|**Spear or Shield: Leveraging Generative AI to Tackle Security Threats of Intelligent Network Services**|Hongyang Du et.al.|[2306.02384](http://arxiv.org/abs/2306.02384)|null|
@@ -4799,7 +4799,7 @@
 |**2019-12-26**|**Benchmarking Adversarial Robustness**|Yinpeng Dong et.al.|[1912.11852](http://arxiv.org/abs/1912.11852)|**[link](https://github.com/advboxes/AdvBox)**|
 |**2020-09-19**|**Segmentations-Leak: Membership Inference Attacks and Defenses in Semantic Image Segmentation**|Yang He et.al.|[1912.09685](http://arxiv.org/abs/1912.09685)|null|
 |**2019-12-18**|**An Adversarial Perturbation Oriented Domain Adaptation Approach for Semantic Segmentation**|Jihan Yang et.al.|[1912.08954](http://arxiv.org/abs/1912.08954)|null|
-|**2019-12-19**|**In Defense of the Triplet Loss Again: Learning Robust Person Re-Identification with Fast Approximated Triplet Loss and Label Distillation**|Ye Yuan et.al.|[1912.07863](http://arxiv.org/abs/1912.07863)|null|
+|**2019-12-19**|**In Defense of the Triplet Loss Again: Learning Robust Person Re-Identification with Fast Approximated Triplet Loss and Label Distillation**|Ye Yuan et.al.|[1912.07863](http://arxiv.org/abs/1912.07863)|**[link](https://github.com/VITA-Group/FAT)**|
 |**2019-11-22**|**Enhancing Cross-task Black-Box Transferability of Adversarial Examples with Dispersion Reduction**|Yantao Lu et.al.|[1911.11616](http://arxiv.org/abs/1911.11616)|null|
 |**2019-11-19**|**Poison as a Cure: Detecting & Neutralizing Variable-Sized Backdoor Attacks in Deep Neural Networks**|Alvin Chan et.al.|[1911.08040](http://arxiv.org/abs/1911.08040)|null|
 |**2019-11-09**|**Improving Machine Reading Comprehension via Adversarial Training**|Ziqing Yang et.al.|[1911.03614](http://arxiv.org/abs/1911.03614)|null|
