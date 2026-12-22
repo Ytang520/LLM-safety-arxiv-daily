@@ -15,6 +15,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**A Compound Framework Combining Rule-Based Scoring, Machine Learning, and Large Language Models for Privilege Document Detection in E-Discovery**|Qiang Mao et.al.|[2612.35158](http://arxiv.org/abs/2612.35158)|null|
+|**2026-12-21**|**Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models**|Takufumi Abe et.al.|[2612.34443](http://arxiv.org/abs/2612.34443)|null|
+|**2026-12-20**|**DomainXiom: Auditable LLM Benchmarks for Closed Domains via Grounded Generation and Expert Interaction**|Donghyun Yoon et.al.|[2612.33357](http://arxiv.org/abs/2612.33357)|null|
+|**2026-12-20**|**Defending LLM Agents That Write to Industrial Controllers**|Veysel Alevcan et.al.|[2612.33286](http://arxiv.org/abs/2612.33286)|null|
+|**2026-12-20**|**What a Decoy Must Survive: Deception Handling and Finding Checks in Open-Source AI Attack Frameworks**|Drishtant Ghosh et.al.|[2612.33242](http://arxiv.org/abs/2612.33242)|null|
+|**2026-12-20**|**Multi-Hop Semantic Association-based Adversarial Attack and Defense Method for Natural Language Processing Systems**|Jiacheng Huang et.al.|[2612.33164](http://arxiv.org/abs/2612.33164)|null|
+|**2026-12-20**|**Security Challenges and Malicious Skills in AI Agent Ecosystems**|Mahesh Kumar et.al.|[2612.32876](http://arxiv.org/abs/2612.32876)|null|
+|**2026-12-19**|**PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies**|Mengxiao Wang et.al.|[2612.32569](http://arxiv.org/abs/2612.32569)|null|
+|**2026-12-19**|**Breaking and Hardening Activation-Probe Monitor Cascades on Open-Weight Reasoning Models**|Niccolò Ronchetti et.al.|[2612.32344](http://arxiv.org/abs/2612.32344)|null|
+|**2026-12-19**|**Surrogate-Based Protection Against System Prompt Leakage in Third-Party LLM Services**|Haowen Pan et.al.|[2612.32338](http://arxiv.org/abs/2612.32338)|null|
 |**2026-12-18**|**Language Model Adaptation for the French Defense Domain**|Ismaël Rousseau et.al.|[2612.31031](http://arxiv.org/abs/2612.31031)|null|
 |**2026-12-18**|**Information-Enhanced Stackelberg Security Games: A Quantitative Information Flow Approach**|Pasquale Malacaria et.al.|[2612.30606](http://arxiv.org/abs/2612.30606)|null|
 |**2026-12-17**|**Capability-Preserving Payload Injection in Open-Weight LLMs: Vulnerability Characterization, Limits, and Defense**|Rodolphe Picot et.al.|[2612.29739](http://arxiv.org/abs/2612.29739)|null|
@@ -3399,6 +3409,10 @@
 |---|---|---|---|---|
 |**2006-08-21**|**AEGIS: Galaxy Spectral Energy Distributions from the X-Ray to Radio**|N. P. Konidaris et.al.|[astro-ph/0608378](http://arxiv.org/abs/astro-ph/0608378)|null|
 |**2004-02-12**|**The Team Keck Treasury Redshift Survey of the GOODS-North Field**|Gregory D. Wirth et.al.|[astro-ph/0401353](http://arxiv.org/abs/astro-ph/0401353)|null|
+|**2026-12-21**|**BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse**|Yiming Sun et.al.|[2612.34327](http://arxiv.org/abs/2612.34327)|null|
+|**2026-12-20**|**Continuous Syndrome Forensics for Proactive Image Manipulation Localization and Reconstruction**|Haonan An et.al.|[2612.33163](http://arxiv.org/abs/2612.33163)|null|
+|**2026-12-20**|**Towards Safer Large Vision Language Models via Agentic Unsafe Intent Clarification**|Xinyue Lou et.al.|[2612.33002](http://arxiv.org/abs/2612.33002)|null|
+|**2026-12-20**|**DiTCloak: Protecting Facial Privacy Against Personalized Text-to-Image Diffusion Transformers via Unlearnable Examples**|Xianlong Wang et.al.|[2612.32968](http://arxiv.org/abs/2612.32968)|null|
 |**2026-12-18**|**Dormant Agent: Stealthy Cross-Agent Attacks in VLM-Based Multi-Agent Systems via Emotion Steering**|Junhui Wang et.al.|[2612.30602](http://arxiv.org/abs/2612.30602)|null|
 |**2026-12-18**|**SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models**|Zhongan Wang et.al.|[2612.29966](http://arxiv.org/abs/2612.29966)|null|
 |**2026-12-18**|**Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection**|Daichi Zhang et.al.|[2612.29963](http://arxiv.org/abs/2612.29963)|null|
