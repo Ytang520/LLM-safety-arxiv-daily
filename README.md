@@ -1,4 +1,4 @@
-## Updated on 2026.12.21
+## Updated on 2026.12.22
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -3391,7 +3391,7 @@
 |**2014-09-09**|**Object-Oriented Programming, Functional Programming and R**|John M. Chambers et.al.|[1409.3531](http://arxiv.org/abs/1409.3531)|**[link](https://github.com/Saadnadeem07/Cricbuzz-Management-System-OOP)**|
 |**2013-12-11**|**Semantic Types, Lexical Sorts and Classifiers**|Bruno Mery et.al.|[1312.3168](http://arxiv.org/abs/1312.3168)|**[link](https://github.com/m77203211/scp035)**|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 ## MultiModal Jailbreak & Defense
 
@@ -3400,8 +3400,8 @@
 |**2006-08-21**|**AEGIS: Galaxy Spectral Energy Distributions from the X-Ray to Radio**|N. P. Konidaris et.al.|[astro-ph/0608378](http://arxiv.org/abs/astro-ph/0608378)|null|
 |**2004-02-12**|**The Team Keck Treasury Redshift Survey of the GOODS-North Field**|Gregory D. Wirth et.al.|[astro-ph/0401353](http://arxiv.org/abs/astro-ph/0401353)|null|
 |**2026-12-18**|**Dormant Agent: Stealthy Cross-Agent Attacks in VLM-Based Multi-Agent Systems via Emotion Steering**|Junhui Wang et.al.|[2612.30602](http://arxiv.org/abs/2612.30602)|null|
-|**2026-12-18**|**SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models**|Zhongan Wang et.al.|[2612.29966](http://arxiv.org/abs/2612.29966)|**[link](https://github.com/EvanWangZ/SafeDarwin)**|
-|**2026-12-18**|**Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection**|Daichi Zhang et.al.|[2612.29963](http://arxiv.org/abs/2612.29963)|**[link](https://github.com/Daisy-Zhang/CoEnv)**|
+|**2026-12-18**|**SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models**|Zhongan Wang et.al.|[2612.29966](http://arxiv.org/abs/2612.29966)|null|
+|**2026-12-18**|**Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection**|Daichi Zhang et.al.|[2612.29963](http://arxiv.org/abs/2612.29963)|null|
 |**2026-12-17**|**VLMVaccine: A Defense Against Jailbreak Attacks on Vision-Language Models Preserving Legitimate Functionality and Inference Efficiency**|Hongyi Miao et.al.|[2612.28757](http://arxiv.org/abs/2612.28757)|null|
 |**2026-12-17**|**OERG: Odd-Even Response Geometry for Efficient Test-Time Adversarial Defense of VLMs**|Hongru Huang et.al.|[2612.28616](http://arxiv.org/abs/2612.28616)|null|
 |**2026-12-17**|**One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses**|Jonathan Brokman et.al.|[2612.28459](http://arxiv.org/abs/2612.28459)|null|
@@ -4877,5 +4877,5 @@
 |**2009-08-31**|**Generation of Sound Bullets with a Nonlinear Acoustic Lens**|Alessandro Spadoni et.al.|[0909.0068](http://arxiv.org/abs/0909.0068)|null|
 |**2007-12-10**|**A Catalog of Bright Star Clusters in the Interacting Galaxy M51**|Narae Hwang et.al.|[0712.1420](http://arxiv.org/abs/0712.1420)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
