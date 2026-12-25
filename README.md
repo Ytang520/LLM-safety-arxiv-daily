@@ -3427,7 +3427,7 @@
 |**2026-12-24**|**Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth**|Li Shi et.al.|[2612.40648](http://arxiv.org/abs/2612.40648)|null|
 |**2026-12-24**|**TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report**|Sagnik Basu et.al.|[2612.40402](http://arxiv.org/abs/2612.40402)|null|
 |**2026-12-23**|**CCBA: Controllable Composite Backdoor Attack Against Face Recognition Systems**|Chenghao Wang et.al.|[2612.38595](http://arxiv.org/abs/2612.38595)|null|
-|**2026-12-22**|**Multimodal Unstructured Drive (MUDrive)**|Tim Ross et.al.|[2612.37446](http://arxiv.org/abs/2612.37446)|null|
+|**2026-12-22**|**Multimodal Unstructured Drive (MUDrive)**|Tim Ross et.al.|[2612.37446](http://arxiv.org/abs/2612.37446)|**[link](https://github.com/timdross/MUDrive)**|
 |**2026-12-21**|**BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse**|Yiming Sun et.al.|[2612.34327](http://arxiv.org/abs/2612.34327)|null|
 |**2026-12-20**|**Continuous Syndrome Forensics for Proactive Image Manipulation Localization and Reconstruction**|Haonan An et.al.|[2612.33163](http://arxiv.org/abs/2612.33163)|null|
 |**2026-12-20**|**Towards Safer Large Vision Language Models via Agentic Unsafe Intent Clarification**|Xinyue Lou et.al.|[2612.33002](http://arxiv.org/abs/2612.33002)|null|
