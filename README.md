@@ -15,6 +15,14 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**Gibberish Detector: High-Accuracy Text Classification Model**|Madhur Jindal et.al.|[2612.44778](http://arxiv.org/abs/2612.44778)|null|
+|**2026-12-28**|**AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection**|Kailin Huang et.al.|[2612.44501](http://arxiv.org/abs/2612.44501)|null|
+|**2026-12-28**|**Do Language Models Reassess Safety When the Task Changes?**|Jincheng Ying et.al.|[2612.44404](http://arxiv.org/abs/2612.44404)|null|
+|**2026-12-27**|**CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees**|Zedian Shao et.al.|[2612.43636](http://arxiv.org/abs/2612.43636)|null|
+|**2026-12-27**|**Reshaping the Network Data Lifecycle with Generative AI**|Xuanhao Luo et.al.|[2612.43599](http://arxiv.org/abs/2612.43599)|null|
+|**2026-12-26**|**SGuard: A Semantic Firewall for LLM Agents at the Network Gateway**|Cheng Li et.al.|[2612.42606](http://arxiv.org/abs/2612.42606)|null|
+|**2026-12-26**|**LLMs and Formal Grammar**|Daisuke Bekki et.al.|[2612.42512](http://arxiv.org/abs/2612.42512)|null|
+|**2026-12-24**|**CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference**|Nahom Birhan et.al.|[2612.41579](http://arxiv.org/abs/2612.41579)|null|
 |**2026-12-23**|**SuperSycophantic: Stress-Testing Frontier Models from Single- to Multi-Turn Sycophancy**|Terry Jingchen Zhang et.al.|[2612.40612](http://arxiv.org/abs/2612.40612)|null|
 |**2026-12-24**|**DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning**|Kingshuk Gupta et.al.|[2612.40394](http://arxiv.org/abs/2612.40394)|null|
 |**2026-12-23**|**A Policy-Driven Automated Red-Teaming Framework for Large Language Models**|Goran Piskachev et.al.|[2612.39937](http://arxiv.org/abs/2612.39937)|null|
@@ -3423,8 +3431,8 @@
 |---|---|---|---|---|
 |**2006-08-21**|**AEGIS: Galaxy Spectral Energy Distributions from the X-Ray to Radio**|N. P. Konidaris et.al.|[astro-ph/0608378](http://arxiv.org/abs/astro-ph/0608378)|null|
 |**2004-02-12**|**The Team Keck Treasury Redshift Survey of the GOODS-North Field**|Gregory D. Wirth et.al.|[astro-ph/0401353](http://arxiv.org/abs/astro-ph/0401353)|null|
-|**2026-12-24**|**QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models**|Ziyang Dou et.al.|[2612.40649](http://arxiv.org/abs/2612.40649)|null|
-|**2026-12-24**|**Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth**|Li Shi et.al.|[2612.40648](http://arxiv.org/abs/2612.40648)|null|
+|**2026-12-28**|**QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models**|Ziyang Dou et.al.|[2612.40649](http://arxiv.org/abs/2612.40649)|null|
+|**2026-12-24**|**Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth**|Li Shi et.al.|[2612.40648](http://arxiv.org/abs/2612.40648)|**[link](https://github.com/LyLyTM/raielab)**|
 |**2026-12-24**|**TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report**|Sagnik Basu et.al.|[2612.40402](http://arxiv.org/abs/2612.40402)|null|
 |**2026-12-23**|**CCBA: Controllable Composite Backdoor Attack Against Face Recognition Systems**|Chenghao Wang et.al.|[2612.38595](http://arxiv.org/abs/2612.38595)|null|
 |**2026-12-22**|**Multimodal Unstructured Drive (MUDrive)**|Tim Ross et.al.|[2612.37446](http://arxiv.org/abs/2612.37446)|null|
