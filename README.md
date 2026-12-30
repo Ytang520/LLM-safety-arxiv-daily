@@ -15,7 +15,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-29**|**Trojan Workers in Decentralized LLM Inference**|Niccolò Ronchetti et.al.|[2612.47153](http://arxiv.org/abs/2612.47153)|null|
+|**2026-12-29**|**Trojan Workers in Decentralized LLM Inference**|Niccolò Ronchetti et.al.|[2612.47153](http://arxiv.org/abs/2612.47153)|**[link](https://github.com/LyLyTM/trojanworkers-lab)**|
 |**2026-12-29**|**Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents**|Weixian Deng et.al.|[2612.46389](http://arxiv.org/abs/2612.46389)|null|
 |**2026-12-28**|**Gibberish Detector: High-Accuracy Text Classification Model**|Madhur Jindal et.al.|[2612.44778](http://arxiv.org/abs/2612.44778)|null|
 |**2026-12-28**|**AHA: Multi-agent Adversarial Hypothesis Audit for AI-Generated Text Detection**|Kailin Huang et.al.|[2612.44501](http://arxiv.org/abs/2612.44501)|null|
